@@ -1,0 +1,30 @@
+# LoRA Training Requirements
+# Install with: pip install -r requirements.txt
+
+# PyTorch with CUDA (change cu121 to match your CUDA version)
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Diffusers & Transformers
+diffusers>=0.24.0
+transformers>=4.35.0
+accelerate>=0.24.0
+safetensors>=0.4.0
+
+# LoRA/PEFT
+peft>=0.7.0
+
+# Image processing
+Pillow>=10.0.0
+
+# Training utilities
+tqdm>=4.66.0
+datasets>=2.15.0
+
+# Optional: Memory optimization
+xformers>=0.0.22
+
+# Optional: Gradio Web UI
+gradio>=4.0.0

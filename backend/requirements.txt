@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+diffusers
+transformers
+torch
+torchvision
+opencv-python
+pillow
+accelerate
+numpy
+scipy
+ftfy
+onnxruntime
+safetensors
+omegaconf
+einops
